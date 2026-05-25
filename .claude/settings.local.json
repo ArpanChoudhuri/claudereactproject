@@ -1,0 +1,7 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(find \"/mnt/c/Users/arpan/source/repos/claudeproject\" -name \"layout.tsx\" -type f)"
+    ]
+  }
+}
